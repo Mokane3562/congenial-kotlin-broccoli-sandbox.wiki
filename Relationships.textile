@@ -1,33 +1,48 @@
 **Action**
-
+Has an ActionType
+Has a Chip value
 
 **ActionType**
 
-**Betting Round**
-
 **Big Blind**
+Is a Player
+Is a Position
 
 **Card**
+Has a Suit
+Has a Rank
 
 **Chip**
 
 **Combo**
+Has two Ranks
 
 **Dealer**
+Is a Player
+Is a Position
 
 **Deck**
+Has 52 Cards
 
 **Equity**
 
 **Flop**
+Is a Street
 
 **Game**
 
 **Hand**
+Has five Cards
+Has a Type
 
 **HandType**
 
 **Player**
+Has Chips
+Has a Pocket
+Has a Position
+Has a Range
+Use Actions
 
 **Play Round**
 
@@ -52,6 +67,8 @@
 **Stack**
 
 **State**
+
+**Street**
 
 **Strength**
 
