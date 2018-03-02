@@ -44,13 +44,13 @@ Has a Position
 Has a Range
 Use Actions
 
-**Play Round**
-
 **Pocket**
+Has two Cards
 
 **Position**
 
 **Pot**
+Has Chips
 
 **Preflop**
 
