@@ -1,0 +1,85 @@
+*Action*
+Actions are made by players; they themselves do nothing. Typically of the type check, bet, fold, etc. They also change the state of the game eg. increase the pot, show folded cards, indicate interest in their hand.
+
+*ActionType*
+There are a limited number of actions in poker:
+* bet
+* call
+* check
+* fold
+* raise
+
+*Betting Round*
+* preflop
+* flop
+* turn 
+* river
+
+*Big Blind*
+The player two seats left of the dealer. Forced to pay the blind at the start of the
+
+*Card*
+A standard playing card with a rank and a suit.
+
+*Chip*
+A substitution for money. Traded on the risk in the game. Usually in coloured denominations.
+
+*Combo*
+Represents Two ranks which are suited or unsuited. eg. AKo, 55, TJs.
+
+*Dealer*
+The Player whose turn it is to deal cards. Last to go unless in preflop.
+
+*Deck*
+A deck of 52 cards.
+
+*Equity*
+
+*Flop*
+The second round of betting. Three cards are on the table now face up. Small blind goes first.
+
+*Game*
+
+*Hand*
+A five card combination which is comparable to all other five card combinations.
+
+*HandType*
+There are a limited number of hand types (and hands for that matter). eg pair, flush, etc.
+
+*Player*
+A participant of the game who takes on different roles and responsibilities throughout and tries to win or get as many chips as possible.
+
+*Play Round*
+Whenever the winner of the pot resolves a play round has passed.
+
+*Pocket*
+The two cards each player has that are hidden from other players.
+
+*Position*
+Location at the table relative to the dealer.
+
+*Pot*
+The collection of wagers that each player has made over the game.
+
+*Preflop*
+The round of betting before any table cards are seen. Left of big blind goes first.
+
+*Range*
+
+*Rank*
+Number value of the card. Comparable.
+
+*River*
+The fourth and final round of betting. Five cards on the table. Small blind goes first.
+
+*Round*
+When each player had dealt an equal and nonzero number and of times a round has passed.
+
+*Small Blind*
+*Stack*
+*State*
+*Strength*
+*Suit*
+*Table*
+*Turn*
+*Value*
