@@ -9,14 +9,8 @@ There are a limited number of actions in poker:
 * fold
 * raise
 
-*Betting Round*
-* preflop
-* flop
-* turn 
-* river
-
 *Big Blind*
-The player two seats left of the dealer. Forced to pay the blind at the start of the
+The player two seats left of the dealer. Forced to pay the blind at the start of the round.
 
 *Card*
 A standard playing card with a rank and a suit.
@@ -34,6 +28,7 @@ The Player whose turn it is to deal cards. Last to go unless in preflop.
 A deck of 52 cards.
 
 *Equity*
+Generally your percent chance to win given a particular point in the hand. Pot equity is your current equity in the hand times the current pot.
 
 *Flop*
 The second round of betting. Three cards are on the table now face up. Small blind goes first.
@@ -65,6 +60,7 @@ The collection of wagers that each player has made over the game.
 The round of betting before any table cards are seen. Left of big blind goes first.
 
 *Range*
+The range of cards a player could have in their pocket.
 
 *Rank*
 Number value of the card. Comparable.
@@ -76,10 +72,31 @@ The fourth and final round of betting. Five cards on the table. Small blind goes
 When each player had dealt an equal and nonzero number and of times a round has passed.
 
 *Small Blind*
+The player to the left of the dealer.
+
 *Stack*
-*State*
+The chips a player owns.
+
+*Street*
+* preflop
+* flop
+* turn 
+* river
+
 *Strength*
+See equity.
+
 *Suit*
+* clubs
+* hearts
+* spades
+* diamonds
+
 *Table*
+The surface a game is played on.
+
 *Turn*
+Third street.
+
 *Value*
+See equity.
