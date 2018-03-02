@@ -44,6 +44,12 @@ Has a Position
 Has a Range
 Use Actions
 
+**RoundOfPlay**
+Has a Pot
+Has a winning Hand
+Has a winning Player
+Uses all Streets
+
 **Pocket**
 Has two Cards
 
@@ -55,6 +61,7 @@ Has Chips
 **Preflop**
 
 **Range**
+Has Cards
 
 **Rank**
 
